@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Empreenda TG//2o encontro//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Empreenda TG
+BEGIN:VTIMEZONE
+TZID:America/Sao_Paulo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0300
+TZNAME:-03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:empreenda-tg-2o-encontro-20261207@templogospel
+DTSTAMP:20261201T210000Z
+DTSTART;TZID=America/Sao_Paulo:20261207T200000
+DTEND;TZID=America/Sao_Paulo:20261207T213000
+SUMMARY:Empreenda TG · 2º encontro
+LOCATION:IEQ Templo Gospel\, Rua 31 de Março\, 2930\, Curitiba - PR
+DESCRIPTION:Segundo encontro do Empreenda TG\, a rede de empresários e emp
+ reendedores da TG.\n\n“Consagre ao Senhor tudo o que você faz\, e os se
+ us planos serão bem-sucedidos.” Provérbios 16:3\n\nConexão\, desenvol
+ vimento\, parcerias\, capacitação\, divulgação de negócios e geraçã
+ o de oportunidades.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amanhã às 20h: Empreenda TG · 2º encontro (Rua 31 de Março
+ \, 2930)
+TRIGGER:-P1D
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Em 1 hora: Empreenda TG · 2º encontro (Rua 31 de Março\, 293
+ 0)
+TRIGGER:-PT1H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
