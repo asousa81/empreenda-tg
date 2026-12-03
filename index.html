@@ -13,34 +13,39 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:#fff;font-family:Montserrat,system-ui,sans-serif;line-height:1.5;min-height:100vh;
 background-image:radial-gradient(900px 600px at 5% 0%,rgba(30,120,70,.22),transparent 60%),radial-gradient(800px 600px at 100% 100%,rgba(20,110,100,.18),transparent 60%)}
-main{max-width:480px;margin:0 auto;padding:28px 20px 40px}
+main{max-width:480px;margin:0 auto;padding:16px 20px 32px}
+main>svg{display:block;width:min(280px,80%);height:auto;margin:0 auto 14px}
 .logo{display:block;width:min(300px,80%);height:auto;margin:0 auto 28px}
-.encontro{color:var(--verde);font-weight:700;font-size:15px;letter-spacing:.04em;margin:0 0 10px}
-.cartao{border:2px solid #f2f2f2;border-radius:24px;padding:20px;display:grid;grid-template-columns:auto 1px 1fr;gap:18px;align-items:center}
-.dia{font-family:Archivo,sans-serif;font-weight:800;font-size:92px;line-height:.9;color:var(--verde);margin:0}
+.encontro{color:var(--verde);font-weight:700;font-size:14px;letter-spacing:.04em;margin:0 0 8px}
+.cartao{border:2px solid #f2f2f2;border-radius:24px;padding:14px 18px;display:grid;grid-template-columns:auto 1px 1fr;gap:16px;align-items:center}
+.dia{font-family:Archivo,sans-serif;font-weight:800;font-size:80px;line-height:.9;color:var(--verde);margin:0}
 .mes{font-weight:700;font-size:13px;margin:6px 0 0;letter-spacing:.02em}
 .sep{background:#4a5150;align-self:stretch}
 .det p{margin:0}
-.sem{font-weight:700;font-size:24px;line-height:1.15}
-.hora{font-weight:700;font-size:24px;line-height:1.2;color:var(--verde)}
-.local{font-size:18px;margin-top:4px!important}
+.sem{font-weight:700;font-size:22px;line-height:1.15}
+.hora{font-weight:700;font-size:22px;line-height:1.2;color:var(--verde)}
+.local{font-size:17px;margin-top:2px!important}
 .end{font-size:14px;color:var(--mut);margin-top:2px!important}
-.versiculo{font-style:italic;color:var(--mut);font-size:15px;margin:22px 4px 0}
-h2{font-size:15px;font-weight:700;margin:30px 0 12px;color:var(--menta)}
-.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 18px;border-radius:var(--raio);font:600 16px Montserrat,sans-serif;text-decoration:none;text-align:center;border:2px solid var(--verde);transition:transform .15s ease-out,background-color .15s ease-out}
+.versiculo{font-style:italic;color:var(--mut);font-size:14px;line-height:1.45;margin:14px 4px 0}
+h2{font-size:15px;font-weight:700;margin:18px 0 8px;color:var(--menta)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:10px 18px;border-radius:var(--raio);font:600 16px Montserrat,sans-serif;text-decoration:none;text-align:center;border:2px solid var(--verde);transition:transform .15s ease-out,background-color .15s ease-out}
 .btn.p{background:var(--verde);color:#0f0f0f}
 .btn.s{background:transparent;color:var(--verde)}
-.btn.t{border-color:var(--linha);color:var(--menta);min-height:48px;font-size:15px;font-weight:600}
-.btn+.btn{margin-top:12px}
+.btn.t{border-color:var(--linha);color:var(--menta);min-height:44px;padding:8px 10px;font-size:14px;font-weight:600}
+.btn+.btn{margin-top:10px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.duo .btn+.btn{margin-top:0}
 .btn:hover{transform:translateY(-1px)}
 .btn:focus-visible,button:focus-visible{outline:3px solid var(--menta);outline-offset:3px}
 .btn:active{transform:translateY(0)}
 .nota{font-size:13px;color:var(--mut);margin:10px 4px 0}
-.cartaz{display:block;width:100%;max-width:260px;height:auto;margin:34px auto 0;border-radius:14px;border:1px solid var(--linha)}
+.cartaz{display:block;width:100%;max-width:260px;height:auto;margin:28px auto 0;border-radius:14px;border:1px solid var(--linha)}
 footer{margin-top:30px;font-size:12px;color:var(--mut);text-align:center}
-#ok{min-height:20px;font-size:13px;color:var(--verde);margin:8px 4px 0}
+#ok{min-height:0;font-size:13px;color:var(--verde);margin:6px 4px 0}
+#ok:empty{display:none}
 @media (prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
-@media (max-width:360px){.dia{font-size:76px}.cartao{gap:12px;padding:16px}.sem,.hora{font-size:21px}}
+@media (max-width:360px){.dia{font-size:68px}.cartao{gap:12px;padding:12px 14px}.sem,.hora{font-size:20px}}
+@media (max-height:700px){main>svg{width:min(210px,70%);margin-bottom:10px}h2{margin-top:12px}.versiculo{margin-top:10px}}
 </style>
 </head>
 <body>
@@ -74,12 +79,13 @@ footer{margin-top:30px;font-size:12px;color:var(--mut);text-align:center}
 
 <h2>Salve na sua agenda</h2>
 <a class="btn p" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Empreenda%20TG%20%C2%B7%202%C2%BA%20encontro&dates=20261207T200000%2F20261207T213000&ctz=America%2FSao_Paulo&location=IEQ%20Templo%20Gospel%2C%20Rua%2031%20de%20Mar%C3%A7o%2C%202930%2C%20Curitiba%20-%20PR&details=Segundo%20encontro%20do%20Empreenda%20TG%2C%20a%20rede%20de%20empres%C3%A1rios%20e%20empreendedores%20da%20TG.%0A%0A%E2%80%9CConsagre%20ao%20Senhor%20tudo%20o%20que%20voc%C3%AA%20faz%2C%20e%20os%20seus%20planos%20ser%C3%A3o%20bem-sucedidos.%E2%80%9D%20Prov%C3%A9rbios%2016%3A3" target="_blank" rel="noopener">Adicionar ao Google Agenda</a>
-<a class="btn s" href="empreenda-tg-2o-encontro.ics" download="empreenda-tg-2o-encontro.ics">Baixar para iPhone, Outlook ou outro</a>
-<p class="nota">O aviso já vai com o endereço e dois lembretes: um dia antes e uma hora antes. O encontro vai das 20h às 21h30.</p>
+<a class="btn s" href="empreenda-tg-2o-encontro.ics" download="empreenda-tg-2o-encontro.ics">Baixar para iPhone ou Outlook</a>
 
 <h2>Como chegar</h2>
+<div class="duo">
 <a class="btn t" href="https://www.google.com/maps/search/?api=1&query=Rua%2031%20de%20Mar%C3%A7o%2C%202930%2C%20Curitiba%20-%20PR" target="_blank" rel="noopener">Ver no mapa</a>
 <a class="btn t" href="#copiar" id="copiar" role="button">Copiar endereço</a>
+</div>
 <p id="ok" role="status" aria-live="polite"></p>
 
 <img class="cartaz" src="cartaz-2o-encontro.png" alt="Cartaz do 2º encontro do Empreenda TG: segunda, 07 de dezembro, às 20h, na TG." width="540" height="960">
